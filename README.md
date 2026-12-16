@@ -10,6 +10,8 @@ Talk in voice channels, keep conversations going in chat, share your screen, lis
 
 **[Website](https://officialgamershub.com/Natter/)** · **[Downloads](https://officialgamershub.com/Natter/downloads/)** · **[Releases](https://github.com/daneleo35/Natter/releases)** · **[Full feature list](https://officialgamershub.com/Natter/features/)** · **[Wiki and guides](https://github.com/daneleo35/Natter/wiki)**
 
+[![Natter Voice Chat on AlternativeTo](https://alternativeto.net/static/badges/badge-compact-color.svg)](https://alternativeto.net/software/natter-voice-chat/about/?utm_source=badge&utm_medium=referral)
+
 ![Natter's main workspace, with voice channels, members, tool tabs and a Quick chat conversation](https://officialgamershub.com/Natter/assets/friday-crew.png)
 
 *The Natter workspace, shown with a sample community. Stay in voice while using chat, files, screen sharing and clips.*
