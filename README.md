@@ -20,6 +20,8 @@ Talk in voice channels, keep conversations going in chat, share your screen, lis
 
 The [latest release](https://github.com/daneleo35/Natter/releases/latest) includes clients and standalone servers. Download links and release notes are also available on the [Natter website](https://officialgamershub.com/Natter/downloads/).
 
+**Why version numbers can jump.** We test changes on our private Natter server using Natter clients. Public releases keep the version number of the build we publish, so the numbers can jump when several builds are tested privately between releases.
+
 | Package | Platform | Format | Get started |
 | --- | --- | --- | --- |
 | Desktop client | Windows x64 | EXE installer | [Download](https://github.com/daneleo35/Natter/releases/latest) · [Join a server](https://github.com/daneleo35/Natter/wiki/Join-your-first-server) |
