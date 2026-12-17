@@ -20,7 +20,13 @@ Talk in voice channels, keep conversations going in chat, share your screen, lis
 
 The [latest release](https://github.com/daneleo35/Natter/releases/latest) includes clients and standalone servers. Download links and release notes are also available on the [Natter website](https://officialgamershub.com/Natter/downloads/).
 
-**Why version numbers can jump.** We test changes on our private Natter server using Natter clients. Public releases keep the version number of the build we publish, so the numbers can jump when several builds are tested privately between releases.
+### About Natter's version numbering
+
+Natter undergoes continuous development and private testing between public releases. Each development update receives its own version number, with selected versions being made publicly available once they are ready.
+
+As a result, you may occasionally notice gaps between public release numbers. This is intentional and reflects the development, testing and improvements carried out between releases.
+
+Public release notes cover all relevant changes introduced since the previous public version.
 
 | Package | Platform | Format | Get started |
 | --- | --- | --- | --- |
