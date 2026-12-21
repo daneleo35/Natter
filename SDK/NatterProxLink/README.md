@@ -2,7 +2,7 @@
 
 NatterProxLink is Natter's Windows shared-memory interface for game positional voice. A game publishes its own position and full orientation; Natter handles session approval, current voice-room access and matching. Games do not need to manage JSON offer files, localhost URLs, a hosted Natter account or the Natter member roster for the self-position mode.
 
-**Requires Natter 4.1.1 or later:** update both the Windows client and voice server before using a NatterProxLink integration. Install the game integration release that matches your game and loader. Existing integrations retain their supported transport during migration.
+**Requires Natter 4.1.1 or later:** update both the Windows client and voice server before using a NatterProxLink integration. Install the game integration release that matches your game and loader. Choose the direct native binding or the supported companion path listed for your game.
 
 ## C# / .NET 8 on Windows
 
@@ -48,7 +48,7 @@ The versioned binary layout is described in `PROTOCOL.md`. The SDK opens host-cr
 
 Ordinary voice, guest identities, room permissions and the server's Game proximity voice module remain authoritative. Matching hints do not authenticate a player or grant room access.
 
-The separate 7 Days to Die integration uses the Mumble positional Link interface and retains credit to the Mumble project and contributors. Natter is independent and is not affiliated with or endorsed by Mumble.
+The revised 4.1.1 Windows client also detects games that publish standard Mumble Link positional data, including 7 Days to Die. Use the matching revised server, approve the prompt and choose a positional group when the game supplies no native session context. Users of the original 4.1.1 packages must manually reinstall both revised client and server. Credit to the Mumble project and contributors for Mumble Link. Natter is independent and is not affiliated with or endorsed by Mumble.
 
 ## Game loaders and companions
 
