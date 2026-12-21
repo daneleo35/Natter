@@ -49,3 +49,11 @@ The versioned binary layout is described in `PROTOCOL.md`. The SDK opens host-cr
 Ordinary voice, guest identities, room permissions and the server's Game proximity voice module remain authoritative. Matching hints do not authenticate a player or grant room access.
 
 The separate 7 Days to Die integration uses the Mumble positional Link interface and retains credit to the Mumble project and contributors. Natter is independent and is not affiliated with or endorsed by Mumble.
+
+## Game loaders and companions
+
+Choose a transport the game actually permits. A supported native plugin can call the writer directly. The Headliners uses a current-user Windows pipe to its companion; The Forest uses a BepInEx plugin and native writer. Sandboxed game mods can use their permitted export API with a companion that validates small, fresh samples and publishes through NatterProxLink. The companion must withdraw missing, stale or invalid positions and still follow Natter's normal session-consent flow.
+
+Farming Simulator 25 has a game-mod and companion option. Project Zomboid and Space Engineers provide companion options alongside optional direct community-loader variants. Check the exact game and loader requirements on the chosen Marketplace release and install only one variant. These game integrations are development previews; live multiplayer verification is still pending.
+
+See the [game integration guide](https://natter.officialgamershub.com/plugin-development/integrate-your-game.html) for the connection choices. The shared-memory protocol and SDK API are the same for both direct and companion writers.
