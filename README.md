@@ -164,4 +164,4 @@ Remote sign-in, chat and connection setup use **HTTPS and secure WebSockets**. V
 
 ## NatterProxLink game SDK
 
-The [NatterProxLink SDK](SDK/NatterProxLink/) provides the Windows shared-memory interface for game positional voice, with C# and native C/C++ source. It is a development preview requiring the matching Natter client and server update. [Game integration guide](https://natter.officialgamershub.com/plugin-development/integrate-your-game.html).
+The [NatterProxLink SDK](SDK/NatterProxLink/) provides the Windows shared-memory interface for game positional voice, with C# and native C/C++ source. It requires Natter 4.1.1 or later on both the Windows client and voice server. [Game integration guide](https://natter.officialgamershub.com/plugin-development/integrate-your-game.html).

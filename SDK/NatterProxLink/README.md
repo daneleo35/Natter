@@ -2,7 +2,7 @@
 
 NatterProxLink is Natter's Windows shared-memory interface for game positional voice. A game publishes its own position and full orientation; Natter handles session approval, current voice-room access and matching. Games do not need to manage JSON offer files, localhost URLs, a hosted Natter account or the Natter member roster for the self-position mode.
 
-**Development preview:** this interface requires the matching Natter desktop and server update. Existing released integrations retain their supported transport during migration. A source SDK update does not update an installed Natter client.
+**Requires Natter 4.1.1 or later:** update both the Windows client and voice server before using a NatterProxLink integration. Install the game integration release that matches your game and loader. Existing integrations retain their supported transport during migration.
 
 ## C# / .NET 8 on Windows
 
